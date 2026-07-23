@@ -5,7 +5,7 @@
 </h3>
 
 <p align="center">
-Passionate about building efficient software solutions, solving real-world problems, and continuously learning modern technologies.
+Passionate about building software that solves real-world problems and continuously learning modern technologies.
 </p>
 
 <p align="center">
@@ -18,23 +18,22 @@ Passionate about building efficient software solutions, solving real-world probl
 <img src="https://skillicons.dev/icons?i=java" width="90"/>
 </p>
 
-<img align="right" alt="Coding" width="380"
-src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+<img align="right" alt="Coding" width="380" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
 ## 👨‍💻 About Me
 
-I'm **Thiyanesh S**, a recent **B.Tech Information Technology graduate** from Chennai with a strong interest in **Java development** and software engineering.
+I'm **Thiyanesh S**, a B.Tech Information Technology graduate passionate about **Java development** and software engineering.
 
-I enjoy building real-world applications, improving my problem-solving skills, and learning technologies that help me grow as a developer. Currently, I'm strengthening my knowledge in **Java, Data Structures & Algorithms, Spring Boot, SQL, Git, and GitHub**, while also exploring **Artificial Intelligence**.
+I enjoy building practical applications, improving my problem-solving skills, and learning technologies that help me grow as a developer. Currently, I'm expanding my knowledge in **Java, Spring Boot, Data Structures & Algorithms, SQL, Git, and GitHub**, while also exploring **Artificial Intelligence**.
 
-I believe in writing clean, maintainable code and continuously improving through hands-on projects and practical learning. My goal is to build reliable software and grow as a professional Software Developer.
+My goal is to build reliable software, continuously improve my technical skills, and contribute to meaningful software projects.
 
 - 🎓 B.Tech Information Technology Graduate
 - ☕ Passionate Java Developer
 - 💻 Interested in Software Development & Artificial Intelligence
-- 🌱 Currently learning Spring Boot, DSA and Git
+- 🌱 Currently learning Spring Boot, DSA, Git and GitHub
 - 🚀 Building Real-World Projects
-- 🎯 Seeking Software Developer Opportunities
+- 🎯 Open to Software Developer Opportunities
 - 📍 Chennai, India
 
 ---
@@ -43,29 +42,7 @@ I believe in writing clean, maintainable code and continuously improving through
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,html,css,bootstrap,mysql,git,github,vscode" />
-
-</p>
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=thiyanesh25&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thiyanesh25&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=thiyanesh25&theme=tokyonight"/>
+<img src="https://skillicons.dev/icons?i=java,html,css,bootstrap,mysql,git,github,vscode" />
 
 </p>
 
@@ -87,6 +64,6 @@ I believe in writing clean, maintainable code and continuously improving through
 
 ---
 
-## 💬 Favorite Quote
+## 💬 Quote
 
-> **"Code. Learn. Improve. Repeat." 🚀**
+> **"Keep learning. Keep building. Success will follow." 🚀**
